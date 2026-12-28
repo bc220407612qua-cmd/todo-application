@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Daily tasks</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h2>My Daily Tasks</h2>
+        <p>My daily activities</p>
+    </header>
+    <main class="container">
+        <section>
+            <h2>Add New Tasks</h2>
+        </section>
+   
+    <form>
+        <label for="task">Task Title</label>
+        <input type="text"  id="task" placeholder="Enter text">
+        <label for="date">Due Date</label>
+        <input type="date" id="date">
+
+        <label for="priority">Priority</label>
+        <select id="priority">
+           <option>High</option>
+          <option>Medium</option>
+          <option>Low</option>
+        </select>
+       <button  type="button">Add Task</button>
+    </form>
+    <section>
+
+        <h2>My Tasks</h2>
+    
+        <button type="button">All</button>
+    
+        <button type="button">Active</button>
+    
+        <button type="button">Completed</button>
+        <ul>
+            <li>
+                <input type="checkbox">
+                <span>High</span>
+                <button type="button">Edit</button>
+                <button type="button">Delete</button>
+            </li>
+            <li>
+                <input type="checkbox">
+                <span>Medium</span>
+                <button type="button">Edit</button>
+                <button type="button">Delete</button>
+            </li>
+            <li>
+                <input type="checkbox">
+                <span>Low</span>
+                <button type="button">Edit</button>
+                <button type="button">Delete</button>
+            </li>
+        </ul>
+    
+    </section>
+
+    <footer>
+
+        <p>@ My Daily Tasks - 2026</p>
+    
+    </footer>
+</main>
+</body>
+</html>
