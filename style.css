@@ -82,7 +82,24 @@ button:hover {
         flex-wrap: wrap;
     }
 }
+.high {
+    background-color: #f8d7da;
+    color: #842029;
+}
 
+.medium {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+.low {
+    background-color: #d1e7dd;
+    color: #0f5132;
+}
+
+.completed {
+    text-decoration: line-through;
+}
 /* Mobile */
 @media (max-width: 480px) {
     .container {
