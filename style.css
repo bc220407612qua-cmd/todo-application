@@ -75,7 +75,8 @@ button:hover {
 /* Tablet */
 @media (max-width: 768px) {
     .container {
-        width: 95%;
+        width: 96%;
+        padding: 10px;
     }
 
     li {
